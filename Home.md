@@ -3,15 +3,15 @@
 Написан для автоматизации и удовлетворения личных потребностей.
 ***
 ## Телеграм чать
-Главное меню 
+### Главное меню 
 
 ![main](https://github.com/A-V-tor/Bot-secretar/assets/106368820/2cd050c9-dd7a-4436-a5de-b03fa180407a)
 
-Календарь с тренировками
+### Календарь с тренировками
 
 ![234234](https://github.com/A-V-tor/Bot-secretar/assets/106368820/1e56b9c8-a253-4e29-a8f3-3951cb501d12)
 
-Расходы
+### Расходы
 
 ![journal](https://github.com/A-V-tor/Bot-secretar/assets/106368820/887beec2-5a94-4d2c-bdff-2c34f82d7650)
 
